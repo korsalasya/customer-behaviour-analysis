@@ -128,12 +128,3 @@ LIMIT 10;
 _Dashboard screenshots will be added here._
 
 
-
-## Key Insights
-
-- **Top category:** CATEGORY NAME generated the highest revenue, about X% of total sales.
-- **Discounts:** Orders with a discount averaged $X compared with $Y without, so discounts DO / DO NOT raise the order value.
-- **Ratings:** The highest average rating was in CATEGORY during SEASON (X.XX), and the lowest was in CATEGORY during SEASON (X.XX).
-- **Subscribers:** Subscribers buy every X days on average compared with Y days for non-subscribers.
-- **Customers:** AGE GROUP contributes the most revenue (X%), and LOCATION is the top-earning location.
-
