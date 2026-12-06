@@ -123,8 +123,6 @@ FROM customer
 GROUP BY location
 ORDER BY total_revenue DESC
 LIMIT 10;
-## Power BI Dashboard
 
-_Dashboard screenshots will be added here._
 
 
